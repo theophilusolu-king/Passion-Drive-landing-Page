@@ -5,8 +5,7 @@
 .para{background-color: blueviole; margin-left: 5px;}
 .strong{font-size: 15px; margin-top: 20px; color:hsl(0, 0%, 20%);}
 .br{color:#8A63D2; font-style: italic;}
-.one{background-color: blue;}
-.two{background-color: black; display: flex; align-items: center; justify-content: flex-end; gap: 16px;}
+.two{display: flex; align-items: center; justify-content: flex-end; gap: 16px;}
 .a{text-decoration: none; font-size: clamp(0.8rem, 1vw, 1rem); font-style: oblique; color: #8A63D2;}
 .three{position: relative; display: flex; align-items: center;}
 .nav-lin{display: flex; align-items: center; gap: 16px; list-style: none; margin: 0; padding: 0;}
